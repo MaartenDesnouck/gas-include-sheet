@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This project is archived and no longer maintained.** Part of the archived gas ecosystem; use clasp for Apps Script development today.
+
 # Sheet, a Google Sheet library for gas-include
 
 ```
